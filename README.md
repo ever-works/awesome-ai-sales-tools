@@ -8,7 +8,7 @@ A curated directory of AI SDRs, AI sales assistants, prospecting and revenue-int
 - [AI SDRs (5)](#ai-sdrs)
 - [Conversation Intelligence (4)](#conversation-intelligence)
 - [CRM AI Assistants (4)](#crm-ai-assistants)
-- [Prospecting & Enrichment (4)](#prospecting--enrichment)
+- [Prospecting & Enrichment (5)](#prospecting--enrichment)
 - [Sales Coaching (1)](#sales-coaching)
 
 
@@ -47,6 +47,7 @@ A curated directory of AI SDRs, AI sales assistants, prospecting and revenue-int
 - [Apollo.io](https://apollo.io/) - B2B sales intelligence and engagement platform with a contact database, email sequencing, and AI-powered deal insights. Serves prospecting teams and account executives. Freemium model with paid upgrades. ([Read more](/details/apollo-io.md)) `Freemium` `API` `AI-Powered` `Paid`
 - [Clay](https://clay.com/) - Prospecting and data enrichment platform that aggregates information from multiple sources to build lead lists and personalize outreach. Used by growth and sales teams for account research. Offers a free plan and paid tiers. ([Read more](/details/clay.md)) `Freemium` `API` `AI-Powered` `Paid`
 - [Common Room](https://www.commonroom.io/) - Community and revenue intelligence platform that identifies buying signals from product usage, social, and community data. Helps sales teams prioritize accounts based on intent. Paid pricing. ([Read more](/details/common-room.md)) `AI-Powered` `Paid` `Enterprise` `API`
+- [Revenue Scout](https://revenuescout.ai/) - Revenue Scout finds public posts on Reddit, LinkedIn, X, Facebook, Instagram, TikTok and YouTube from people asking for a product or service like yours, explains why each one fits, and drafts a reply for you to review and post yourself. It starts with 2,000 free credits; paid monthly credit plans start at $49. ([Read more](/details/revenue-scout.md)) `AI-Powered` `Paid`
 - [ZoomInfo SalesOS](https://www.zoominfo.com/) - B2B contact and company database with advanced search, enrichment, and sales intelligence features. Supports prospecting teams building targeted account lists. Paid enterprise pricing. ([Read more](/details/zoominfo-salesos.md)) `Paid` `Enterprise` `API` `AI-Powered`
 
 ## Sales Coaching
