@@ -14,6 +14,7 @@ A curated directory of AI SDRs, AI sales assistants, prospecting and revenue-int
 
 ## AI Email Outreach
 
+- [Autotouch AI](https://www.autotouch.ai/) - AI-first B2B sales engagement platform combining Research Tables, 5-provider verified email and mobile waterfall enrichment, multichannel sequences (email, LinkedIn, 6-line parallel dialer), 2-way Attio/HubSpot sync, and hosted MCP. Free trial with 50 credits and paid plans. ([Read more](/details/autotouch-ai.md)) `Freemium` `AI-Powered` `Paid` `MCP`
 - [Instantly.ai](https://instantly.ai/) - Cold email outreach platform with unlimited sending accounts, AI-powered warmup, and campaign analytics. Designed for sales teams and agencies running high-volume email campaigns. Paid subscription. ([Read more](/details/instantly-ai.md)) `AI-Powered` `Paid` `API`
 - [Lavender](https://www.lavender.ai/) - AI email coach that analyzes sales emails in real time and suggests improvements for reply rates. Integrates with inboxes and CRMs to help reps write better outreach. Freemium and paid plans. ([Read more](/details/lavender.md)) `Freemium` `AI-Powered` `Paid` `API`
 - [Outreach](https://www.outreach.io/) - Sales execution platform offering AI-powered email outreach, sequence automation, and deal management. Designed for revenue organizations to streamline prospecting and pipeline. Paid subscription. ([Read more](/details/outreach.md)) `AI-Powered` `Paid` `Enterprise` `API`
